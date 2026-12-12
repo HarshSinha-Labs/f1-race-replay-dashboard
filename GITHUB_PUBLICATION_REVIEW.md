@@ -1,6 +1,6 @@
 # GitHub publication review
 
-**Status:** Public portfolio target; local repository only, no commits or remote. The first commit still needs a curated code-first file list.
+**Status:** Published as a public, code-first repository on 12 December 2026: https://github.com/Vibe-Coder-Harsh/f1-race-replay-dashboard
 
 - **Code:** MIT license added for original code and documentation only; see LICENSE_SCOPE.md. It does not grant rights to data or other third-party material.
 - **Data source:** OpenF1 historical API. Its documentation describes the service as unofficial and historical access as free, but it does not state a license for the underlying timing and interval values.
