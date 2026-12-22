@@ -22,3 +22,8 @@ The collector requires network access. Source caches, frame data, and the genera
 ## License and data
 
 MIT applies to original project code and documentation only. Third-party data and the data-embedded replay are excluded; see [license scope](LICENSE_SCOPE.md) and the [publication review](GITHUB_PUBLICATION_REVIEW.md).
+
+## Live interactive dashboard
+
+Open the [interactive dashboard](https://vibe-coder-harsh.github.io/f1-race-replay-dashboard/) in a browser. The dashboard includes a visible **Data credits** link with source notes and usage limits.
+
